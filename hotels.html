@@ -68,14 +68,14 @@
             <ul class="catalog-filter-list">
               <li class="catalog-filter-item">
                 <label class="control" for="control-input-pool">
-                  <input class="visually-hidden control-input" id="control-input-pool" type="checkbox" name="pool">
+                  <input class="visually-hidden control-input" id="control-input-pool" type="checkbox" name="pool" checked>
                   <span class="control-mark-checkbox"></span>
                   Бассейн
                 </label>
               </li>
               <li class="catalog-filter-item">
                 <label class="control" for="control-input-parking">
-                  <input class="visually-hidden control-input" id="control-input-parking" type="checkbox" name="parking">
+                  <input class="visually-hidden control-input" id="control-input-parking" type="checkbox" name="parking" checked>
                   <span class="control-mark-checkbox"></span>
                   Парковка
                 </label>
@@ -94,22 +94,22 @@
             <legend class="catalog-filter-title">Тип жилья:</legend>
             <ul class="catalog-filter-list">
               <li class="catalog-filter-item">
-                <label class="control">
+                <label class="control" for="control-input-hotel">
                   <input class="visually-hidden control-input" id="control-input-hotel" type="radio" name="type-of-accommodation" value="hotel" checked>
                   <span class="control-mark-radio"></span>
                   Гостиница
                 </label>
               </li>
               <li class="catalog-filter-item">
-                <label class="control">
-                  <input class="visually-hidden control-input" type="radio" name="type-of-accommodation" value="motel">
+                <label class="control" for="control-input-motel">
+                  <input class="visually-hidden control-input" id="control-input-motel" type="radio" name="type-of-accommodation" value="motel">
                   <span class="control-mark-radio"></span>
                   Мотель
                 </label>
               </li>
               <li class="catalog-filter-item">
-                <label class="control">
-                  <input class="visually-hidden control-input" type="radio" name="type-of-accommodation" value="apartments">
+                <label class="control" for="control-input-apartments">
+                  <input class="visually-hidden control-input" id="control-input-apartments" type="radio" name="type-of-accommodation" value="apartments">
                   <span class="control-mark-radio"></span>
                   Апартаменты
                 </label>
@@ -120,12 +120,12 @@
           <fieldset class="catalog-filter-group">
             <legend class="catalog-filter-title">Стоимость, ₽:</legend>
             <div class="price-container">
-              <label class="filter-range-control">
-                <input class="catalog-filter-input catalog-filter-input-from" type="number" name="min-price" value="0">
+              <label class="filter-range-control" for="catalog-filter-input-from">
+                <input class="catalog-filter-input catalog-filter-input-from" id="catalog-filter-input-from" type="number" name="min-price" value="0">
                 <span class="catalog-filter-input-placeholder">От</span>
               </label>
-              <label class="filter-range-control">
-                <input class="catalog-filter-input catalog-filter-input-to" type="number" name="max-price" value="9000">
+              <label class="filter-range-control" for="catalog-filter-input-to">
+                <input class="catalog-filter-input catalog-filter-input-to" id="catalog-filter-input-to" type="number" name="max-price" value="9000">
                 <span class="catalog-filter-input-placeholder">До</span>
               </label>
             </div>

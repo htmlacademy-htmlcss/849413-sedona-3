@@ -989,15 +989,15 @@ body {
 }
 
 .cards-view-card {
-  background-image: url("../img/icons/cards-card.svg");
+  background-image: url("../img/icons/сards-card.svg");
 }
 
 .cards-view-big-card {
-  background-image: url("../img/icons/cards-big-card.svg");
+  background-image: url("../img/icons/сards-big-card.svg");
 }
 
 .cards-view-list {
-  background-image: url("../img/icons/cards-list.svg");
+  background-image: url("../img/icons/сards-list.svg");
 }
 
 .cards-order[aria-current="page"] {

@@ -468,7 +468,7 @@ body {
 }
 
 .services-item-house {
-  background-image: url("../img/icons/Services-home.svg");
+  background-image: url("../img/icons/services-home.svg");
   background-repeat: no-repeat;
   background-size: 75px 72px;
   background-position: center 81px;
@@ -476,7 +476,7 @@ body {
 }
 
 .services-item-food {
-  background-image: url("../img/icons/Services-food.svg");
+  background-image: url("../img/icons/services-food.svg");
   background-repeat: no-repeat;
   background-size: 75px 72px;
   background-position: center 81px;
@@ -484,7 +484,7 @@ body {
 }
 
 .services-item-souvenirs {
-  background-image: url("../img/icons/Services-souvenir.svg");
+  background-image: url("../img/icons/services-souvenir.svg");
   background-repeat: no-repeat;
   background-size: 75px 76px;
   background-position: center 81px;
@@ -989,15 +989,15 @@ body {
 }
 
 .cards-view-card {
-  background-image: url("../img/icons/Cards-card.svg");
+  background-image: url("../img/icons/cards-card.svg");
 }
 
 .cards-view-big-card {
-  background-image: url("../img/icons/Cards-big-card.svg");
+  background-image: url("../img/icons/cards-big-card.svg");
 }
 
 .cards-view-list {
-  background-image: url("../img/icons/Cards-list.svg");
+  background-image: url("../img/icons/cards-list.svg");
 }
 
 .cards-order[aria-current="page"] {

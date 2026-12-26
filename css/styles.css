@@ -691,6 +691,7 @@ body {
   margin: 0;
   padding: 0;
   border: none;
+  max-width: min-content;
 }
 
 .catalog-filter-group:nth-child(2) {
@@ -704,6 +705,7 @@ body {
   padding-left: 36px;
   font-size: 18px;
   line-height: 23px;
+  overflow-wrap: break-word;
 }
 
 .control:hover {
